@@ -25,27 +25,27 @@ The project presents a space environment with a 3D station, Earth, background st
 
 Clone the repository:
 
-`ash
+```bash
 git clone https://github.com/PetrasinTodorovic2/space-station-virtual-tour.git
-`
+```
 
 Install dependencies:
 
-`ash
+```bash
 npm install
-`
+```
 
 Run the development server:
 
-`ash
+```bash
 npm run dev
-`
+```
 
 Open the application in browser:
 
-`	xt
+```txt
 http://localhost:5173
-`
+```
 
 ## Project Purpose
 
